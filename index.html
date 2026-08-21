@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bundeli Bhaiya | Authentic Bundelkhand Chaat</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #d35400;
+            --primary-dark: #b84300;
+            --accent: #f39c12;
+            --dark: #1a1a1a;
+            --card-bg: #242424;
+            --text-light: #f5f5f5;
+            --text-muted: #aaaaaa;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: var(--dark);
+            color: var(--text-light);
+            line-height: 1.5;
+            padding-bottom: 80px;
+        }
+
+        /* Top Notification Bar */
+        .promo-banner {
+            background: linear-gradient(90deg, #d35400, #e67e22);
+            color: #fff;
+            text-align: center;
+            padding: 10px 15px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+
+        .container {
+            max-width: 480px;
+            margin: 0 auto;
+            padding: 20px 16px;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        .logo-placeholder {
+            width: 110px;
+            height: 110px;
+            margin: 0 auto 15px;
+            border-radius: 50%;
+            border: 3px solid var(--accent);
+            background: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .logo-placeholder img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .hero h1 {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: #fff;
+            letter-spacing: 0.5px;
+        }
+
+        .hero .tagline {
+            font-size: 0.95rem;
+            color: var(--accent);
+            font-weight: 600;
+            margin-top: 4px;
+        }
+
+        .badge-row {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .badge {
+            background: rgba(243, 156, 18, 0.15);
+            color: var(--accent);
+            border: 1px solid var(--accent);
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+
+        /* Section Headings */
+        h2.section-title {
+            font-size: 1.25rem;
+            margin: 25px 0 15px;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        h2.section-title::before {
+            content: "";
+            width: 4px;
+            height: 18px;
+            background: var(--primary);
+            border-radius: 2px;
+        }
+
+        /* Menu Cards */
+        .menu-list {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .menu-item {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 16px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            border: 1px solid #333;
+        }
+
+        .item-details h3 {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: #fff;
+        }
+
+        .item-details p {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            margin-top: 4px;
+        }
+
+        .item-price {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--accent);
+            white-space: nowrap;
+            margin-left: 12px;
+        }
+
+        /* Info / Location Card */
+        .info-card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 18px;
+            border: 1px solid #333;
+            margin-top: 10px;
+        }
+
+        .info-row {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 14px;
+        }
+
+        .info-row:last-child {
+            margin-bottom: 0;
+        }
+
+        .info-icon {
+            font-size: 1.2rem;
+            line-height: 1;
+        }
+
+        .info-text h4 {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: #fff;
+        }
+
+        .info-text p {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        /* Action Buttons */
+        .action-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px 14px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.85rem;
+            transition: 0.2s ease;
+            text-align: center;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: #fff;
+        }
+
+        .btn-primary:hover {
+            background: var(--primary-dark);
+        }
+
+        .btn-whatsapp {
+            background: #25D366;
+            color: #fff;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            margin-top: 35px;
+            font-size: 0.75rem;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Discount Offer -->
+    <div class="promo-banner">
+        🎉 GRAND OPENING: 15% OFF (First 3 Days!)
+    </div>
+
+    <div class="container">
+        <!-- Hero Section -->
+        <header class="hero">
+            <div class="logo-placeholder">
+                <!-- Replace 'logo.png' with your actual logo file -->
+                <img src="logo.png" alt="Bundeli Bhaiya Logo">
+            </div>
+            <h1>BUNDELI BHAIYA</h1>
+            <p class="tagline">Authentic Bundelkhand Chaat & Samosa</p>
+            
+            <div class="badge-row">
+                <span class="badge">Leaf Dona Served</span>
+                <span class="badge">Desi Spices</span>
+                <span class="badge">Hygienic Prep</span>
+            </div>
+        </header>
+
+        <!-- Menu Section -->
+        <section>
+            <h2 class="section-title">Specialty Menu</h2>
+            <div class="menu-list">
+                <div class="menu-item">
+                    <div class="item-details">
+                        <h3>Samosa Chaat</h3>
+                        <p>Crushed crispy samosa topped with warm ragda/chole, sweet tamarind & spicy mint chutneys, sev, and onions.</p>
+                    </div>
+                    <div class="item-price">₹40</div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="item-details">
+                        <h3>Aloo Chaap (Tikki Chaat)</h3>
+                        <p>Crispy griddle-fried spiced potato patties served piping hot with signature Bundeli chutneys and masala.</p>
+                    </div>
+                    <div class="item-price">₹40</div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="item-details">
+                        <h3>Khasta Chaat</h3>
+                        <p>Flaky, layered dal-stuffed kachori crushed and loaded with zesty curd, ragda, and traditional seasonings.</p>
+                    </div>
+                    <div class="item-price">₹45</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Location & Timings -->
+        <section>
+            <h2 class="section-title">Location & Hours</h2>
+            <div class="info-card">
+                <div class="info-row">
+                    <div class="info-icon">📍</div>
+                    <div class="info-text">
+                        <h4>DLF Food Street</h4>
+                        <p>Opposite DLF Cyber City Main Gate, Gachibowli, Hyderabad</p>
+                    </div>
+                </div>
+                <div class="info-row">
+                    <div class="info-icon">⏰</div>
+                    <div class="info-text">
+                        <h4>Timings</h4>
+                        <p>6:00 PM – 12:00 AM (Open Daily)</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Call to Actions -->
+            <div class="action-grid">
+                <!-- Replace with your actual Google Maps location link -->
+                <a href="https://maps.google.com/?q=DLF+Cyber+City+Gachibowli" target="_blank" class="btn btn-primary">
+                    📍 Get Directions
+                </a>
+                <!-- Replace phone number with your WhatsApp contact -->
+                <a href="https://wa.me/919999999999?text=Hi%20Bundeli%20Bhaiya,%20I%20have%20an%20inquiry!" target="_blank" class="btn btn-whatsapp">
+                    💬 WhatsApp Us
+                </a>
+            </div>
+        </section>
+
+        <footer>
+            <p>Bundeli Bhaiya • Authentic Flavors, Made Fresh Everyday.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
