@@ -5,7 +5,8 @@ Single-page site for Bundeli Bhaiya — Authentic Bundelkhand Chaat.
 ## Contents
 
 - `index.html` — the whole site (markup + inline CSS)
-- `logo.png` — logo used in the hero section
+- `logo.jpg` — logo used in the hero section, 605x330, downscaled from the
+  full-resolution original kept outside this repo at `../images/logo.png`
 
 ## Run locally
 
