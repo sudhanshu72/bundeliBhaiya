@@ -20,5 +20,8 @@ Then visit http://localhost:8000
 
 ## Deployment
 
-Hosted on GitHub Pages, published from the `main` branch (root folder).
-Any push to `main` republishes the site.
+Hosted on Vercel, linked to this repo. There is no build step: the project is
+plain static HTML, so Vercel serves the repo root as-is.
+
+Any push to `main` triggers a production deploy. Pushes to other branches get
+their own preview URL.

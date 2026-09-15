@@ -197,6 +197,25 @@
             color: var(--text-muted);
         }
 
+        /* Location Map */
+        .map-frame {
+            width: 100%;
+            aspect-ratio: 16 / 11;
+            min-height: 200px;
+            margin-top: 12px;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid #333;
+            background: #2a2a2a;
+        }
+
+        .map-frame iframe {
+            display: block;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
         /* Action Buttons */
         .action-grid {
             display: grid;
@@ -264,6 +283,57 @@
             </div>
         </header>
 
+        <!--
+            Find Us sits directly below the hero so a first-time visitor sees
+            where the stall is before scrolling through the menu.
+
+            To pin the map exactly, replace the two coordinates in the iframe
+            src below (currently a name search, which Google may resolve to an
+            approximate spot). Open the stall in Google Maps on a desktop and
+            copy the numbers after the "@" in the address bar, for example
+            .../@17.441234,78.348765,17z -> lat 17.441234, lng 78.348765.
+            Then use:
+            https://maps.google.com/maps?q=17.441234,78.348765&z=17&output=embed
+        -->
+        <section>
+            <h2 class="section-title">Find Us</h2>
+            <div class="info-card">
+                <div class="info-row">
+                    <div class="info-icon">📍</div>
+                    <div class="info-text">
+                        <h4>DLF Food Street</h4>
+                        <p>Opposite DLF Cyber City Main Gate, Gachibowli, Hyderabad</p>
+                    </div>
+                </div>
+                <div class="info-row">
+                    <div class="info-icon">⏰</div>
+                    <div class="info-text">
+                        <h4>Open Daily</h4>
+                        <p>6:00 PM – 12:00 AM</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="map-frame">
+                <iframe
+                    title="Map showing the location of Bundeli Bhaiya in Gachibowli, Hyderabad"
+                    src="https://maps.google.com/maps?q=Bundeli%20Bhaiya%2C%20Gachibowli%2C%20Hyderabad&z=17&output=embed"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    allowfullscreen></iframe>
+            </div>
+
+            <div class="action-grid">
+                <a href="https://share.google/Plgs70mZwEDmoN0pl" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                    📍 Get Directions
+                </a>
+                <!-- TODO: replace 919999999999 with the real WhatsApp number -->
+                <a href="https://wa.me/919999999999?text=Hi%20Bundeli%20Bhaiya,%20I%20have%20an%20inquiry!" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+                    💬 WhatsApp Us
+                </a>
+            </div>
+        </section>
+
         <!-- Menu Section -->
         <section>
             <h2 class="section-title">Specialty Menu</h2>
@@ -291,39 +361,6 @@
                     </div>
                     <div class="item-price">₹45</div>
                 </div>
-            </div>
-        </section>
-
-        <!-- Location & Timings -->
-        <section>
-            <h2 class="section-title">Location & Hours</h2>
-            <div class="info-card">
-                <div class="info-row">
-                    <div class="info-icon">📍</div>
-                    <div class="info-text">
-                        <h4>DLF Food Street</h4>
-                        <p>Opposite DLF Cyber City Main Gate, Gachibowli, Hyderabad</p>
-                    </div>
-                </div>
-                <div class="info-row">
-                    <div class="info-icon">⏰</div>
-                    <div class="info-text">
-                        <h4>Timings</h4>
-                        <p>6:00 PM – 12:00 AM (Open Daily)</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Call to Actions -->
-            <div class="action-grid">
-                <!-- Replace with your actual Google Maps location link -->
-                <a href="https://maps.google.com/?q=DLF+Cyber+City+Gachibowli" target="_blank" class="btn btn-primary">
-                    📍 Get Directions
-                </a>
-                <!-- Replace phone number with your WhatsApp contact -->
-                <a href="https://wa.me/919999999999?text=Hi%20Bundeli%20Bhaiya,%20I%20have%20an%20inquiry!" target="_blank" class="btn btn-whatsapp">
-                    💬 WhatsApp Us
-                </a>
             </div>
         </section>
 
