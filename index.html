@@ -273,6 +273,24 @@
             color: #fff;
         }
 
+        /* Review call to action */
+        .review-card {
+            text-align: center;
+        }
+
+        .review-copy {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-bottom: 14px;
+        }
+
+        .btn-review {
+            width: 100%;
+            background: var(--accent);
+            color: #1a1a1a;
+            font-weight: 700;
+        }
+
         /* Footer */
         footer {
             text-align: center;
@@ -435,6 +453,22 @@
                     </div>
                     <div class="item-price">₹30</div>
                 </div>
+            </div>
+        </section>
+
+        <!--
+            /review redirects to the Google listing from vercel.json. Swap the
+            destination for the Google Business Profile review link, which looks
+            like https://g.page/r/<code>/review and opens the star rating dialog
+            directly instead of the listing page.
+        -->
+        <section>
+            <h2 class="section-title">Loved It?</h2>
+            <div class="info-card review-card">
+                <p class="review-copy">A quick review helps more chaat lovers find our stall.</p>
+                <a href="/review" target="_blank" rel="noopener noreferrer" class="btn btn-review">
+                    ⭐ Rate us on Google
+                </a>
             </div>
         </section>
 

@@ -4,6 +4,11 @@
       "source": "/chat",
       "destination": "https://wa.me/message/DNC66ZYMT6ICN1",
       "permanent": false
+    },
+    {
+      "source": "/review",
+      "destination": "https://share.google/Plgs70mZwEDmoN0pl",
+      "permanent": false
     }
   ]
 }
