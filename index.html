@@ -134,11 +134,33 @@
         .menu-item {
             background: var(--card-bg);
             border-radius: 12px;
-            padding: 16px;
+            padding: 14px;
             display: flex;
             justify-content: space-between;
-            align-items: flex-start;
+            align-items: center;
+            gap: 12px;
             border: 1px solid #333;
+        }
+
+        .item-photo {
+            width: 72px;
+            height: 72px;
+            flex: 0 0 72px;
+            border-radius: 10px;
+            object-fit: cover;
+            background: #1a1a1a;
+        }
+
+        /* min-width lets the description wrap instead of stretching the row */
+        .item-details {
+            min-width: 0;
+        }
+
+        .item-name-hi {
+            display: block;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--accent);
         }
 
         .item-details h3 {
@@ -338,27 +360,73 @@
             <h2 class="section-title">Specialty Menu</h2>
             <div class="menu-list">
                 <div class="menu-item">
+                    <img class="item-photo" src="img/samosa-chaat.jpg" alt="Samosa Chaat" loading="lazy">
                     <div class="item-details">
+                        <span class="item-name-hi">समोसा चाट</span>
                         <h3>Samosa Chaat</h3>
-                        <p>Crushed crispy samosa topped with warm ragda/chole, sweet tamarind & spicy mint chutneys, sev, and onions.</p>
+                        <p>Crispy samosa pieces topped with curd, chutneys, sev and spices.</p>
                     </div>
-                    <div class="item-price">₹40</div>
+                    <div class="item-price">₹60</div>
                 </div>
 
                 <div class="menu-item">
+                    <img class="item-photo" src="img/aaloo-tikki-chaat.jpg" alt="Aaloo Tikki Chaat" loading="lazy">
                     <div class="item-details">
-                        <h3>Aloo Chaap (Tikki Chaat)</h3>
-                        <p>Crispy griddle-fried spiced potato patties served piping hot with signature Bundeli chutneys and masala.</p>
+                        <span class="item-name-hi">आलू टिक्की चाट</span>
+                        <h3>Aaloo Tikki Chaat</h3>
+                        <p>Crispy potato patty topped with curd, chutneys, sev and spices.</p>
                     </div>
-                    <div class="item-price">₹40</div>
+                    <div class="item-price">₹80</div>
                 </div>
 
                 <div class="menu-item">
+                    <img class="item-photo" src="img/karela-chaat.jpg" alt="Karela Chaat" loading="lazy">
                     <div class="item-details">
-                        <h3>Khasta Chaat</h3>
-                        <p>Flaky, layered dal-stuffed kachori crushed and loaded with zesty curd, ragda, and traditional seasonings.</p>
+                        <span class="item-name-hi">करेला चाट</span>
+                        <h3>Karela Chaat</h3>
+                        <p>Crispy karela-shaped pieces, made with maida, topped with chutneys, sev and spices.</p>
                     </div>
-                    <div class="item-price">₹45</div>
+                    <div class="item-price">₹50</div>
+                </div>
+
+                <div class="menu-item">
+                    <img class="item-photo" src="img/karela-aaloo-tikki-mix-chaat.jpg" alt="Karela Aaloo Tikki Mix Chaat" loading="lazy">
+                    <div class="item-details">
+                        <span class="item-name-hi">करेला आलू टिक्की मिक्स चाट</span>
+                        <h3>Karela Aaloo Tikki Mix Chaat</h3>
+                        <p>Crispy karela-shaped pieces and potato patty topped with curd, chutneys, sev and spices.</p>
+                    </div>
+                    <div class="item-price">₹100</div>
+                </div>
+
+                <div class="menu-item">
+                    <img class="item-photo" src="img/paneer-aaloo-tikki-chaat.jpg" alt="Paneer Aaloo Tikki Chaat" loading="lazy">
+                    <div class="item-details">
+                        <span class="item-name-hi">पनीर आलू टिक्की चाट</span>
+                        <h3>Paneer Aaloo Tikki Chaat</h3>
+                        <p>Potato patty topped with grated paneer, curd, chutneys, sev and spices.</p>
+                    </div>
+                    <div class="item-price">₹100</div>
+                </div>
+
+                <div class="menu-item">
+                    <img class="item-photo" src="img/sev-puri.jpg" alt="Sev Puri" loading="lazy">
+                    <div class="item-details">
+                        <span class="item-name-hi">सेव पूरी</span>
+                        <h3>Sev Puri</h3>
+                        <p>Crisp puris loaded with tangy chutneys, spices and a generous layer of sev.</p>
+                    </div>
+                    <div class="item-price">₹30</div>
+                </div>
+
+                <div class="menu-item">
+                    <img class="item-photo" src="img/pani-puri.jpg" alt="Pani Puri" loading="lazy">
+                    <div class="item-details">
+                        <span class="item-name-hi">पानीपुरी</span>
+                        <h3>Pani Puri</h3>
+                        <p>Crispy puris filled with spiced water, potatoes and tangy chutney.</p>
+                    </div>
+                    <div class="item-price">₹30</div>
                 </div>
             </div>
         </section>
